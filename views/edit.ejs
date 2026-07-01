@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Edit Student</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+            padding: 20px;
+        }
+
+        .box {
+            width: 420px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        .field {
+            margin-bottom: 12px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>Edit Student</h2>
+
+    <form method="POST" action="/update/<%= student._id %>">
+
+        <div class="field">
+            <label>Student ID</label>
+            <input type="text" value="<%= student.studentId %>" disabled>
+        </div>
+
+        <div class="field">
+            <label>Name</label>
+            <input type="text" name="name" value="<%= student.name %>">
+        </div>
+
+        <div class="field">
+            <label>Class</label>
+            <input type="number" name="class" value="<%= student.class %>">
+        </div>
+
+        <div class="field">
+            <label>Section</label>
+            <input type="text" name="section" value="<%= student.section %>">
+        </div>
+
+        <div class="field">
+            <label>Roll No</label>
+            <input type="number" name="rollNo" value="<%= student.rollNo %>">
+        </div>
+
+        <div class="field">
+            <label>Age</label>
+            <input type="number" name="age" value="<%= student.age %>">
+        </div>
+
+        <div class="field">
+            <label>Gender</label>
+            <input type="text" name="gender" value="<%= student.gender %>">
+        </div>
+
+        <div class="field">
+            <label>Marks</label>
+            <input type="number" name="marks" value="<%= student.marks %>">
+        </div>
+
+        <button type="submit">Update</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

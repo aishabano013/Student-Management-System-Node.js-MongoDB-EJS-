@@ -1,0 +1,12 @@
+{
+  "type": "module",
+  "dependencies": {
+
+    "color": "^5.0.3",
+    "colors": "^1.4.0",
+    "ejs": "^6.0.1",
+    "express": "^5.2.1",
+    "module": "^2.0.0",
+    "mongodb": "^7.4.0"
+  }
+}
