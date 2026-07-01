@@ -35,7 +35,8 @@ Student-Management-System/
 📸 UI Preview 
 
 <img width="1157" height="606" alt="image" src="https://github.com/user-attachments/assets/b273f7dc-c357-455a-a5cc-e68451df404a" />
-<img width="495" height="543" alt="image" src="https://github.com/user-attachments/assets/ce9d9d7c-77bc-4074-a311-f68878e0eb14" /> <img width="559" height="570" alt="image" src="https://github.com/user-attachments/assets/2f9f85b2-3a89-4c00-af58-fc9dc99cb94f" />
+<img width="497" height="565" alt="image" src="https://github.com/user-attachments/assets/11102bfc-ce8e-48fe-aa3a-29c4da222612" />  <img width="411" height="607" alt="image" src="https://github.com/user-attachments/assets/92d2a46f-7c45-4cde-807e-e8444dcb9218" />
+
 
 
 🚀 Future Improvements
